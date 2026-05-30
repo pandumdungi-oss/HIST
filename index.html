@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Utangulizi wa Historia | Introduction to History</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Georgia', 'Times New Roman', serif;
+            background: #faf7f0;
+            color: #1e2a2e;
+            line-height: 1.55;
+            scroll-behavior: smooth;
+        }
+
+        /* Main container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* Hero / header section */
+        .hero {
+            background: linear-gradient(135deg, #2c3e2f 0%, #1f3b2c 100%);
+            color: #fef9e6;
+            border-radius: 2rem 2rem 2rem 0;
+            padding: 2.5rem 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+            transition: all 0.2s;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            letter-spacing: -0.5px;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            border-left: 6px solid #e6c384;
+            padding-left: 1.2rem;
+        }
+
+        .hero h1 small {
+            font-size: 1.3rem;
+            font-weight: 400;
+            opacity: 0.85;
+            display: block;
+            margin-top: 0.3rem;
+        }
+
+        .hero p.lead {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            max-width: 85%;
+            font-style: italic;
+            opacity: 0.95;
+        }
+
+        /* Card style sections */
+        .card {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.03), 0 2px 6px rgba(0, 0, 0, 0.05);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.1s ease;
+            border: 1px solid #ece4d7;
+        }
+
+        .card h2 {
+            font-size: 1.85rem;
+            font-weight: 600;
+            color: #2c4b32;
+            border-bottom: 3px solid #e6c384;
+            display: inline-block;
+            padding-bottom: 0.35rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #3e5a3f;
+            margin: 1.2rem 0 0.6rem 0;
+        }
+
+        .card h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #5b3e1f;
+            margin: 0.8rem 0 0.4rem;
+        }
+
+        .card p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+            color: #2c2b28;
+        }
+
+        /* Lists */
+        .styled-list {
+            margin: 1rem 0 1rem 1.8rem;
+        }
+
+        .styled-list li {
+            margin: 0.6rem 0;
+            line-height: 1.45;
+        }
+
+        .grid-2 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            margin: 1.2rem 0 0.5rem;
+        }
+
+        .grid-item {
+            flex: 1 1 280px;
+            background: #fefaf3;
+            padding: 1.2rem;
+            border-radius: 1.2rem;
+            border-left: 5px solid #c9ac7c;
+        }
+
+        .grid-item strong {
+            color: #5e3a1f;
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge {
+            background: #eef2e6;
+            color: #2c4b32;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Key concepts block */
+        .concept-block {
+            background: #f6f2e9;
+            padding: 1.2rem 1.6rem;
+            border-radius: 1.2rem;
+            margin: 1.2rem 0;
+        }
+
+        .concept-block p {
+            margin-bottom: 0.5rem;
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, #e2cfaa, transparent);
+            margin: 1.8rem 0;
+        }
+
+        /* footnote & footer */
+        .footer-note {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2d5c0;
+            font-size: 0.9rem;
+            color: #5f5b50;
+        }
+
+        @media (max-width: 680px) {
+            .container {
+                padding: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p.lead {
+                max-width: 100%;
+            }
+            .card {
+                padding: 1.2rem;
+            }
+            .card h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+        a {
+            text-decoration: none;
+            color: #2a6b3c;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .highlight {
+            background: #fff0cf;
+            padding: 0.1rem 0.2rem;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- sehemu ya kichwa / utangulizi mkuu -->
+    <div class="hero">
+        <h1>UTANGULIZI WA HISTORIA
+            <small>Kuelewa zamani, kuunda leo, kuandaa kesho</small>
+        </h1>
+        <p class="lead">Historia ni zaidi ya matukio na tarehe — ni uchunguzi wa uzoefu wa binadamu, mageuzi, na hekima. Hapa tunachunguza maana, mbinu, na umuhimu wa historia kama uga muhimu wa elimu na fikra.</p>
+    </div>
+
+    <!-- SEHEMU YA 1: Historia ni nini? -->
+    <div class="card">
+        <h2>📖 Historia ni nini?</h2>
+        <p>Neno “historia” linatokana na Kigiriki <em>historia</em> (ἱστορία), kumaanisha “uchunguzi” au “maarifa yanayopatikana kwa utafiti.” Historia si orodha ya majina na miaka tu — ni fani changamfu inayotafuta kuelewa, kufasiri na kuelezea maisha ya binadamu kwenye nyakati tofauti. Ni kumbukumbu ya pamoja ya jamii; hadithi yetu ya jinsi tulivyofika tulipo leo.</p>
+        <p>Historia inachunguza mabadiliko na mwendelezo, ushindi na misiba, maisha ya kawaida na mageuzi makubwa ya kijamii, kiuchumi na kisiasa. Kwa msingi huu, historia inaturuhusu kujiuliza: <span class="highlight">Tulitoka wapi? Ni nini kilituchagiza?</span></p>
+    </div>
+
+    <!-- SEHEMU YA 2: Kwa nini tunajifunza historia? -->
+    <div class="card">
+        <h2>🧭 Kwa nini tunasoma historia?</h2>
+        <p>Historia ina majukumu muhimu kwa watu binafsi na jamii kwa ujumla. Hapa kuna sababu kuu:</p>
+        <ul class="styled-list">
+            <li><strong>🔍 Kuelewa Vyema Ulimwengu wa Leo:</strong> Mipaka ya nchi, lugha, teknolojia, migogoro na desturi zote ni matokeo ya zamani. Historia inasaidia kuelewa “kwa nini mambo yalivyo.”</li>
+            <li><strong>📚 Kujifunza kutoka Kwenye Mafanikio na Makosa:</strong> Kwa kuchunguza jinsi jamii zilivyokabiliana na changamoto (magonjwa, vita, mabadiliko ya kiuchumi) tunapata busara ya kuepuka makosa na kutumia mbinu zilizofaulu.</li>
+            <li><strong>🧠 Kukuza Fikra Makini na Huruma:</strong> Mwanahistoria anachambua ushahidi, anabaini upendeleo, na kujenga hoja. Pia kuweka nafsi katika viatu vya waliokuwepo kabla yetu hukuza uelewa na huruma kwa mitazamo tofauti.</li>
+            <li><strong>🏛️ Kuunda Utambulisho na Jamii:</strong> Historia ya taifa, familia, kabila au jumuiya inawapa watu hadithi ya pamoja inayowafunga, na kujibu maswali: Sisi ni nani? Tunatoka wapi?</li>
+        </ul>
+        <div class="concept-block">
+            <p>✨ Kama alivyosema Faulkner: <strong>“Zamani hazifi. Hata hazijapita.”</strong> Tunaishi katika mwangwi wa historia kila siku.</p>
+        </div>
+    </div>
+
+    <!-- SEHEMU YA 3: Mbinu za mwanahistoria -->
+    <div class="card">
+        <h2>🛠️ Ufundi wa Mwanahistoria: Tunajuaje zamani?</h2>
+        <p>Hatuawezi kuzishuhudia matukio ya zamani moja kwa moja, hivyo wanahistoria hutegemea <strong>ushahidi</strong> unaogawanyika katika <strong>vyanzo vya msingi</strong> na <strong>vyanzo vya upili</strong>.</p>
+        <div class="grid-2">
+            <div class="grid-item">
+                <span class="badge">📜 VYANZO VYA MSINGI</span>
+                <strong>Ushahidi wa moja kwa moja wa wakati huo</strong>
+                <p>Barua, shajara, hati rasmi, majarida ya zamani, picha, filamu, vitu vya akiolojia (vyombo, nguo, majengo), na historia simulizi.</p>
+            </div>
+            <div class="grid-item">
+                <span class="badge">📘 VYANZO VYA UPILI</span>
+                <strong>Uchambuzi ulioandaliwa baadaye</strong>
+                <p>Vitabu vya kiada, makala za kitaaluma, tasnifu, tafiti za wasomi, na filamu za kumbukumbu zinazotafsiri vyanzo vya msingi.</p>
+            </div>
+        </div>
+        <h3>Hatua za Utafiti wa Kihistoria:</h3>
+        <ul class="styled-list">
+            <li><strong>1. Kuuliza Swali:</strong> Kuchagua mada au tatizo la kuchunguza.</li>
+            <li><strong>2. Upekuzi (Heuristic):</strong> Kutafuta vyanzo vinavyofaa (msingi na upili).</li>
+            <li><strong>3. Uhakiki (Criticism):</strong> Kuhakiki uhalisi wa chanzo (uhakiki wa nje) na kutathmini kutegemeka, upendeleo, na maana ya maudhui (uhakiki wa ndani). <span class="highlight">Chanzo kuwa cha zamani hakikidhamini ukweli wenyewe!</span></li>
+            <li><strong>4. Usanisi (Synthesis):</strong> Kuunganisha ushahidi kwa masimulizi yenye mantiki, yenye hoja na ushawishi.</li>
+        </ul>
+    </div>
+
+    <!-- SEHEMU YA 4: Dhana muhimu na mijadala katika historia -->
+    <div class="card">
+        <h2>⚖️ Dhana na Mijadala mikuu</h2>
+        <div class="concept-block">
+            <p><strong>🔹 Sababu na Matokeo (Causation):</strong> Kwa nini mambo yalitokea? Wanahistoria hubishania mchanganyiko wa sababu za kiuchumi, kisiasa, kijamii, au majukumu ya viongozi. Mapinduzi ya Ufaransa au Vita Kuu ya Kwanza – yalisababishwa na nini?</p>
+            <p><strong>🔹 Tukio kwa Sadfa (Contingency):</strong> Wazo kwamba matukio siyo ya lazima yametabirika; chaguo na bahati nasibu vinaweza kubadilisha mwelekeo. Historia ni hadithi ya njia zilizochukuliwa na zisizochukuliwa.</p>
+            <p><strong>🔹 Tafsiri na Upendeleo:</strong> Kila mwanahistoria ana mtazamo wake binafsi ulioathiriwa na wakati wake na thamani zake. Kwa hivyo kuna tafsiri mbalimbali kuhusu anguko la Roma, ukoloni, au Vita vya Wenyewe kwa Wenyewe vya Marekani.</p>
+            <p><strong>🔹 Marekebisho ya Kihistoria (Historical Revisionism):</strong> Huu si “kubadilisha historia” bali mchakato wa kawaida wa kuitafsiri upya kwa misingi ya ushahidi mpya au mbinu mpya. (Tofauti na ukanushaji wa kihistoria unaopotoshwa kisiasa).</p>
+        </div>
+    </div>
+
+    <!-- SEHEMU YA 5: Matawi makuu ya historia -->
+    <div class="card">
+        <h2>🌿 Matawi Makuu ya Historia</h2>
+        <p>Historia imegawanyika katika nyanja nyingi maalumu. Hapa kuna baadhi ya matawi muhimu:</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1rem 0 0.5rem;">
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">🏛️ Siasa</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">👥 Jamii (Social)</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">💰 Uchumi</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">🎨 Utamaduni</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">⚔️ Kijeshi/Kidiplomasia</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">📚 Mawazo (Intellectual)</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">🚻 Jinsia</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">🌍 Mazingira (Environmental)</span>
+            <span style="background:#eae3d2; padding:0.3rem 1rem; border-radius:40px;">🏛️ Historia ya Umma</span>
+        </div>
+        <p>Kila tawi linachangia kuleta picha kamili ya ubinadamu. Kwa mfano, historia ya mazingira inachunguza uhusiano kati ya binadamu na asili kuvuka karne, wakati historia ya utamaduni inatazama sanaa, fasihi na mawazo ya watu wa kawaida.</p>
+    </div>
+
+    <!-- SEHEMU YA 6: Umuhimu kwa ulimwengu wa kisasa -->
+    <div class="card">
+        <h2>🌍 Historia kama Njia ya Kufikiri</h2>
+        <p>Historia si orodha ya majibu yaliyokaririwa. Ni taaluma yenye nidhamu, ubunifu na muhimu kwa uraia hai. Katika zama za "habari feki" na masimulizi pinzani, ujuzi wa kihistoria wa kutathmini vyanzo, kuelewa muktadha, na fikra za sababu na mabadiliko ni muhimu zaidi kuliko wakati mwingine wote.</p>
+        <p><span class="highlight">Kujifunza historia ni kuwa raia mwenye ufahamu zaidi, mwenye huruma, na kuwa tayari kuukabili mustakabali kwa hekima inayotokana na zamani.</span></p>
+        <div class="divider"></div>
+        <p style="font-size: 0.95rem; font-style: italic;">📌 Kwa kifupi: historia inatupa uwezo wa kufikiria kwa kina kuhusu mageuzi, nguvu, ubora na udhaifu wa binadamu. Inatukumbusha ya kwamba leo tuliyo nayo ni matokeo ya maelfu ya miaka ya chaguo, mapambano na uvumbuzi.</p>
+    </div>
+
+    <!-- SEHEMU YA KUMBUKUMBU: mfano mfupi wa ushahidi + hitimisho la kufundisha -->
+    <div class="card">
+        <h2>📌 Muhtasari wa Msingi (Takeaway)</h2>
+        <ul class="styled-list">
+            <li><strong>Historia = uchunguzi:</strong> Inategemea ushahidi na tafsiri yenye hoja.</li>
+            <li><strong>Vyanzo vya msingi na upili:</strong> Zana za msingi katika utafiti.</li>
+            <li><strong>Mwanahistoria ana jukumu la kukosoa na kusanisha.</strong></li>
+            <li><strong>Historia inatusaidia kujitambua, kujifunza kutokosa, na kustawisha huruma.</strong></li>
+            <li><strong>Hakuna “historia moja kamili” — kuna tafsiri mbalimbali zenye hoja.</strong></li>
+        </ul>
+        <div class="concept-block" style="background: #e9f0e5; margin-top: 1rem;">
+            <p>📖 <strong>Hadithi ya Mfano:</strong> Fikiria unapata shajara ya mkulima wa karne ya 19 – inaandika nini kuhusu mabadiliko ya tabianchi, magonjwa, au biashara? Hicho ndicho kiini cha historia: kusikiliza sauti zilizosahauliwa na kuunganisha vipande vya ukweli.</p>
+        </div>
+    </div>
+
+    <!-- KITAMBI CHA NYONGEZA: MANENO MUHIMU KWA HARAKA -->
+    <div class="card">
+        <h2>🔑 Maneno muhimu (Glossary fupi)</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between;">
+            <div style="flex:1; min-width: 200px;">
+                <p><strong>Historiografia:</strong> Utafiti wa jinsi historia imeandikwa na kubadilika kwa mbinu za kihistoria.</p>
+                <p><strong>Uhakiki wa ndani:</strong> Kuchunguza usahihi na upendeleo wa chanzo.</p>
+            </div>
+            <div style="flex:1; min-width: 200px;">
+                <p><strong>Ushahidi wa nyenzo:</strong> Mabaki, majengo, sanad za kimaumbile.</p>
+                <p><strong>Watu wa kawaida (history from below):</strong> Mtazamo unaozingatia wanyonge, wafanyakazi, wanawake, na makundi yaliyotengwa.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEHEMU YA MWISHO: KUHAMASISHA KUENDELEA KUSOMA -->
+    <div style="background: #e2dacb; border-radius: 1.5rem; padding: 1.5rem 2rem; text-align: center; margin: 1rem 0 1rem;">
+        <p style="font-size: 1.2rem; font-weight: 500;">📚 “Wale wasiokumbuka zamani wamekataliwa kuwa waongoze wakati ujao.” — George Santayana</p>
+        <p style="margin-top: 0.75rem;">Endelea kuchunguza, uliza maswali, na uwe mtazamaji makini wa ushahidi. Kila siku tunaandika historia mpya.</p>
+    </div>
+
+    <div class="footer-note">
+        <p>© 2026 · Utangulizi wa Historia · Muundo wa HTML kwa elimu na uwasilishaji · Inahimiza fikra makini na uchambuzi wa kina wa zamani.</p>
+        <p>🔍 Vyanzo vya mfano: kazi za wasomi kama Bloch, Carr, na mbinu za kisasa za utafiti wa kihistoria.</p>
+    </div>
+</div>
+</body>
+</html>
